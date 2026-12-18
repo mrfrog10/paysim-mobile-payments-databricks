@@ -19,7 +19,7 @@ The questions are the ones a payments product team asks. What do people use the 
 
 ## 3 insights a product team could act on
 
-1. **Fraud is a night-time problem.** About 340 frauds happen every hour, day or night, but genuine use falls by 99% overnight. Between 02:00 and 04:59 about 1 in 5 transactions is fraud (16–22%), against 0.07% at midday. → Add step-up checks for night-time TRANSFER and CASH_OUT. Few genuine users would notice.
+1. **Fraud is a night-time problem.** Fraud is spread evenly across the day: about 340 frauds fall in each hour of the day over the month (about 11 an hour), while genuine use falls by 99% overnight. Between 02:00 and 04:59 about 1 in 5 transactions is fraud (16–22%), against 0.07% at midday. → Add step-up checks for night-time TRANSFER and CASH_OUT. Few genuine users would notice.
 2. **The current fraud flag misses 99.8% of fraud.** A single rule, a transfer or cash-out that empties the sender's balance, catches 97.6% with no false alarms here. → Make full-balance withdrawals a high-priority alert, after testing it on real data. A simulator can make one rule look better than it is.
 3. **Payments are frequent but small, and few users come back.** PAYMENT is 34% of transactions but 2.5% of value. Week-2 retention is 8%. → Merchant payments are where habits form. Test a second-payment incentive and track week-2 retention.
 
